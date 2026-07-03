@@ -3,7 +3,7 @@
     "img": "assets/img/oni.png",
     "alt": "screenshot of app",
     "title": "Oni-ImageBoard",
-    "description": "Oni-Imageboard, a modern take on imageboard design. Made in Figma. I will be implementing this one in Django and React coming soon.",
+    "description": "A modern take on imageboard design. Made in Figma. I will be implementing this one in Django and React coming soon.",
     "tags": ["Web Design"],
     "repoLink": "/assets/pdf/Oni Imageboard.pdf",
     "repoText": "Design Document PDF"
@@ -12,7 +12,7 @@
     "img": "assets/img/media_vault.png",
     "alt": "screenshot of app",
     "title": "Media Vault",
-    "description": "Media Vault is a full-stack web application that allows users to store, categorize, and share their favorite media—including movies, shows, music, books, and games. Users can create personalized media lists, write reviews, assign custom tags, and recommend titles to others. The app features secure authentication, responsive UI, and a clean dashboard experience for managing large personal libraries.",
+    "description": "Media Vault is a web application that allows users to store, categorize, and share their favorite media—including movies, shows, music, books, and games. Users can create personalized media lists, write reviews, assign custom tags, and recommend titles to others. The app features secure authentication, responsive UI, and a clean dashboard experience for managing large personal libraries.",
     "tags": ["Web Design"],
     "repoLink": "/assets/pdf/MediaVault.Social.pdf",
     "repoText": "Design Document PDF"
@@ -21,7 +21,7 @@
     "img": "assets/img/PMC.png",
     "alt": "screenshot of app",
     "title": "PMC Nordwood Tatcical",
-    "description": "PMC Norwood Tactical (fictional military simulator videogame site).",
+    "description": "PMC Norwood Tactical, a fictional military simulator videogame mockup based on the user interface or games such as Call of Duty.",
     "tags": ["Web Design"],
     "repoLink": "/assets/pdf/PMC NORWOOD TACTICAL.pdf",
     "repoText": "Design Document PDF"
