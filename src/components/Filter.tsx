@@ -13,10 +13,10 @@ function Filter({ filter }: any) {
           <option selected value="*">
             All
           </option>
-          <option value="Web App">Web App</option>
-          <option value="Website">Website</option>
-          <option value="Web Design">Web Design</option>
           <option value="C++">C++</option>
+          <option value="Website">Website</option>
+          <option value="Web App">Web App</option>
+          <option value="Web Design">Web Design</option>
         </select>
       </div>
     </>
