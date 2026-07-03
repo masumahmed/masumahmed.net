@@ -56,9 +56,15 @@
     margin-right: 5px;
     background-color: rgb(255, 255, 255);
     color: rgb(0, 0, 0);
-    padding: 2px;
-    border-radius: 2px;
+    padding: 0.2rem 0.5rem;
+    border-radius: 2rem;
     font-size: small;
+    transition: 1s;
+
+    &:hover {
+      background-color: grey;
+      transition: 1s;
+    }
   }
 
   @media only screen and (max-width: 640px) {

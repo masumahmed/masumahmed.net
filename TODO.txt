@@ -6,11 +6,8 @@
     - python script to generate thumbnails and move pictures to the public folder
     - modify github actions to run the script
 3. Fix Modal Implementation
-4. lightmode with slector
 6. reduce verbose files
-7. make navbar more glass like
 8. migrate to tailwind
 9. fix all eslint errors
 10. Redesing contact page
-11. Blog filtering and search
 15. Fix horizontal alignment for navbar
