@@ -59,7 +59,7 @@
     "title": "Link Locker",
     "description": "A website that encodes and decodes URLs with a given password. This application works by using a two way hash algorithm to encode and decode the link.",
     "videoLink": "https://youtu.be/iMSPQ5wabFM",
-    "videoText": "https://youtu.be/SxkksvAsUzM",
+    "videoText": "youtube",
     "repoLink": "https://github.com/masumahmed/link-locker",
     "repoText": "github",
     "tags": ["Web App"]
