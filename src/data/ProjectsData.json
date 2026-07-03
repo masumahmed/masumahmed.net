@@ -6,7 +6,7 @@
     "description": "Oni-Imageboard, a modern take on imageboard design. Made in Figma. I will be implementing this one in Django and React coming soon.",
     "tags": ["Web Design"],
     "repoLink": "/assets/pdf/Oni Imageboard.pdf",
-    "repoText": "Design Doc PDF"
+    "repoText": "Design Document PDF"
   },
   {
     "img": "assets/img/media_vault.png",
@@ -15,7 +15,7 @@
     "description": "Media Vault is a full-stack web application that allows users to store, categorize, and share their favorite media—including movies, shows, music, books, and games. Users can create personalized media lists, write reviews, assign custom tags, and recommend titles to others. The app features secure authentication, responsive UI, and a clean dashboard experience for managing large personal libraries.",
     "tags": ["Web Design"],
     "repoLink": "/assets/pdf/MediaVault.Social.pdf",
-    "repoText": "Design Doc PDF"
+    "repoText": "Design Document PDF"
   },
   {
     "img": "assets/img/PMC.png",
@@ -24,7 +24,7 @@
     "description": "PMC Norwood Tactical (fictional military simulator videogame site).",
     "tags": ["Web Design"],
     "repoLink": "/assets/pdf/PMC NORWOOD TACTICAL.pdf",
-    "repoText": "Design Doc PDF"
+    "repoText": "Design Document PDF"
   },
   {
     "img": "assets/img/Cyber.png",
