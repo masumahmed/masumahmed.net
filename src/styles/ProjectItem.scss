@@ -67,10 +67,11 @@
     padding: 1rem 0rem;
 
     a img {
-      margin: 1rem auto;
       display: flex;
-      justify-content: center;
+      justify-self: center;
       transition: 1s;
+      width: 100%;
+      margin: 1rem;
     }
 
     .text {
