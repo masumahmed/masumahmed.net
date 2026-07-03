@@ -21,7 +21,9 @@ function ProjectItem({ project }: any) {
   return (
     <>
       <div className="projectItem">
-        <img src={img} alt={alt} />
+        <a target="_blank" href={img}>
+          <img src={img} alt={alt} />
+        </a>
         <div className="text">
           <h3>
             <b>{title}</b>
