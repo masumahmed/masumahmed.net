@@ -1,34 +1,39 @@
 [
   {
+    "img": "assets/img/oni.png",
+    "alt": "screenshot of app",
+    "title": "Oni-ImageBoard",
+    "description": "Oni-Imageboard, a modern take on imageboard design. Made in Figma. I will be implementing this one in Django and React coming soon.",
+    "tags": ["Web Design"],
+    "repoLink": "/assets/pdf/Oni Imageboard.pdf",
+    "repoText": "Design Doc PDF"
+  },
+  {
     "img": "assets/img/media_vault.png",
     "alt": "screenshot of app",
     "title": "Media Vault",
-    "description": "Media Vault is a full-stack web application that allows users to store, categorize, and share their favorite media—including movies, shows, music, books, and games. Users can create personalized media lists, write reviews, assign custom tags, and recommend titles to others. The app features secure authentication, responsive UI, and a clean dashboard experience for managing large personal libraries. Made with React, Express, PostgreSQL, and AWS S3, EB . Mirgated to Vercel.",
-    "tags": ["Fullstack", "Postgres", "PERN", "AWS"],
-    "repoLink": "https://github.com/masumahmedmediavault",
-    "repoText": "github.com/masumahmed/mediavault"
+    "description": "Media Vault is a full-stack web application that allows users to store, categorize, and share their favorite media—including movies, shows, music, books, and games. Users can create personalized media lists, write reviews, assign custom tags, and recommend titles to others. The app features secure authentication, responsive UI, and a clean dashboard experience for managing large personal libraries.",
+    "tags": ["Web Design"],
+    "repoLink": "/assets/pdf/MediaVault.Social.pdf",
+    "repoText": "Design Doc PDF"
   },
   {
-    "img": "assets/img/Screen Shot 2022-09-04 at 9.15.35 PM.png",
-    "alt": "screenshot of text editor and terminal",
-    "title": "FAT32 File System",
-    "description": "In this project I implemented a functional FAT32 file system using a text file in place of an actual storage device. It demonstrates understanding of high level computer science topics in operating systems and file systems.",
-    "title2": "Example MLK.txt",
-    "description2": "The system is able to store any 20Kb text file within it's volume. In the example screenshot I used MLK's famous I had a dream speech. In the FAT (left) you can see the file being allocated. In the volume (right) you can see a subsection of the file's content being stored using the index allocation method for file management.",
-    "repoLink": "https://github.com/masumahmed/filesystem",
-    "repoText": "github.com/masumahmed/filesystem",
-    "tags": ["OS", "C++", "File Systems"]
+    "img": "assets/img/PMC.png",
+    "alt": "screenshot of app",
+    "title": "PMC Nordwood Tatcical",
+    "description": "PMC Norwood Tactical (fictional military simulator videogame site).",
+    "tags": ["Web Design"],
+    "repoLink": "/assets/pdf/PMC NORWOOD TACTICAL.pdf",
+    "repoText": "Design Doc PDF"
   },
   {
-    "img": "assets/img/Screenshot 2023-01-22 at 2.17.19 AM.png",
+    "img": "assets/img/Cyber.png",
     "alt": "screenshot of the website",
-    "title": "Link Locker",
-    "description": "A website that encodes and decodes URLs with a given password. This application works by using a two way hash algorithm to encode and decode the link.",
-    "videoLink": "https://youtu.be/iMSPQ5wabFM",
-    "videoText": "https://youtu.be/SxkksvAsUzM",
-    "repoLink": "https://github.com/masumahmed/link-locker",
-    "repoText": "github.com/masumahmed/link-locker",
-    "tags": ["Fullstack", "Postgres", "Express"]
+    "title": "Cyber//Dreams",
+    "description": "Cyber-Dreams.neocities.org, a website hosting creative work and zines, built as a retro-inspired hub for 90s–2000s digital culture, media, games, music, and fashion.",
+    "liveLink": "https://cyber-dreams.neocities.org",
+    "liveText": "cyber-dreams.neocities.org",
+    "tags": ["Website"]
   },
   {
     "img": "assets/img/Screen Shot 2022-10-15 at 5.05.21 PM.png",
@@ -39,16 +44,7 @@
     "repoText": "replit.com/@masum-ahmed/Windows95UI",
     "liveLink": "https://windows95ui.masum-ahmed.repl.co/",
     "liveText": "windows95ui.masum-ahmed.repl.co",
-    "tags": ["Frontend", "UI"]
-  },
-  {
-    "img": "assets/img/weather-app.png",
-    "alt": "",
-    "title": "Weather App",
-    "description": "A simple weather app that uses the OpenWeatherMap API to get the current weather of a location. The app is able to display the temperature, humidity, and weather condition of the location.",
-    "repoLink": "https://github.com/masumahmed/weather-app",
-    "repoText": "https://github.com/masumahmed/weather-app",
-    "tags": ["Frontend", "UI", "API", "React"]
+    "tags": ["Website"]
   },
   {
     "img": "assets/img/hhcwebsite.png",
@@ -59,6 +55,37 @@
     "repoText": "github.com/... /huntedherocomics.github.io",
     "liveLink": "https://huntedherocomics.github.io",
     "liveText": "huntedherocomics.github.io",
-    "tags": ["Frontend", "UI"]
+    "tags": ["Website"]
+  },
+  {
+    "img": "assets/img/Screen Shot 2022-09-04 at 9.15.35 PM.png",
+    "alt": "screenshot of text editor and terminal",
+    "title": "FAT32 File System",
+    "description": "In this project I implemented a functional FAT32 file system using a text file in place of an actual storage device. It demonstrates understanding of high level computer science topics in operating systems and file systems.",
+    "title2": "Example MLK.txt",
+    "description2": "The system is able to store any 20Kb text file within it's volume. In the example screenshot I used MLK's famous I had a dream speech. In the FAT (left) you can see the file being allocated. In the volume (right) you can see a subsection of the file's content being stored using the index allocation method for file management.",
+    "repoLink": "https://github.com/masumahmed/filesystem",
+    "repoText": "github.com/masumahmed/filesystem",
+    "tags": ["C++"]
+  },
+  {
+    "img": "assets/img/Screenshot 2023-01-22 at 2.17.19 AM.png",
+    "alt": "screenshot of the website",
+    "title": "Link Locker",
+    "description": "A website that encodes and decodes URLs with a given password. This application works by using a two way hash algorithm to encode and decode the link.",
+    "videoLink": "https://youtu.be/iMSPQ5wabFM",
+    "videoText": "https://youtu.be/SxkksvAsUzM",
+    "repoLink": "https://github.com/masumahmed/link-locker",
+    "repoText": "github.com/masumahmed/link-locker",
+    "tags": ["Web App"]
+  },
+  {
+    "img": "assets/img/weather-app.png",
+    "alt": "",
+    "title": "Weather App",
+    "description": "A simple weather app that uses the OpenWeatherMap API to get the current weather of a location. The app is able to display the temperature, humidity, and weather condition of the location.",
+    "repoLink": "https://github.com/masumahmed/weather-app",
+    "repoText": "https://github.com/masumahmed/weather-app",
+    "tags": ["Web App"]
   }
 ]
