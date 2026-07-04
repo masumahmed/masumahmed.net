@@ -4,7 +4,6 @@ function Footer() {
   return (
     <>
       <div className="footer">
-        <p>All rights reserved © masumahmed.net {new Date().getFullYear()}</p>
         <div className="links">
           <a href="https://github.com/masumahmed" target="__blank">
             github
@@ -20,6 +19,7 @@ function Footer() {
           </a>
         </div>
         <p>Made with 💜 and React by Masum Ahmed</p>
+        <p>All rights reserved © masumahmed.net {new Date().getFullYear()}</p>
       </div>
     </>
   );

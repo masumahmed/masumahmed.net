@@ -24,11 +24,7 @@
   .links {
     display: flex;
     flex-wrap: wrap;
-
-    p {
-      color: white;
-      transition: 1s;
-    }
+    margin: 0.5rem 0;
 
     a {
       margin-right: 10px;
@@ -41,5 +37,11 @@
         transition: 0.5s;
       }
     }
+  }
+
+  p {
+    color: grey;
+    margin: 0.5rem 0;
+    transition: 1s;
   }
 }

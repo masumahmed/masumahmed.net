@@ -22,6 +22,7 @@
   h5,
   h6 {
     margin: 0;
+    transition: 1s;
   }
 
   a img {
@@ -69,22 +70,22 @@
 
   @media only screen and (max-width: 640px) {
     flex-direction: column;
-    transition: 1s;
     padding: 1rem 0rem;
+    transition: 1s;
 
     a img {
       display: flex;
       justify-self: center;
-      transition: 1s;
       width: 100%;
       margin: 1rem;
+      transition: 1s;
     }
 
     .text {
       padding: 0rem 2rem;
       margin: 1rem 0;
-      transition: 1s;
       font-size: small;
+      transition: 1s;
     }
   }
 }
