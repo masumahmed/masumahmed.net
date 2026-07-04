@@ -18,7 +18,7 @@ function Home() {
       >
         <Header
           title={"Hi, I’m Masum Ahmed 🪬"}
-          subtitle={"UI/UX, Graphic Design & Web Developer"}
+          subtitle={"UI/UX, Graphic Designer & Web Developer"}
           desc={
             "check out my projects, blog and photos, stay a while and get in contact with me if you want ..."
           }
