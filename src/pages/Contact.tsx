@@ -51,7 +51,7 @@ function Contact() {
             <>
               <h3>Send a message</h3>
               <p>
-                fill out the form below and I'll get back to you as soon as
+                Fill out the form below and I'll get back to you as soon as
                 possible.
               </p>
               <br />
