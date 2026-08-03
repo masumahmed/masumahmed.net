@@ -11,6 +11,9 @@ function Footer() {
           <a href="https://leetcode.com/u/masumahmed/" target="__blank">
             leetcode
           </a>
+          <a href="https://goodreads.com/masum-ahmed/" target="__blank">
+            goodreads
+          </a>
           <a href="https://linkedin.com/in/masum-ahmed" target="__blank">
             linkedin
           </a>
