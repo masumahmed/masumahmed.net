@@ -36,15 +36,6 @@
     "tags": ["Website"]
   },
   {
-    "img": "assets/img/Screen Shot 2022-10-15 at 5.05.21 PM.png",
-    "alt": "screenshot of the website",
-    "title": "Windows 95 Web UI",
-    "description": "A frontend project aimed at recreating the iconic Windows 95 user interface. Features a smei-functional Windows start menu, clock and functional windowing system.",
-    "liveLink": "https://replit.com/@masum-ahmed/Windows95UI#index.html",
-    "liveText": "replit",
-    "tags": ["Website"]
-  },
-  {
     "img": "assets/img/hhcwebsite.png",
     "alt": "screenshot of the website",
     "title": "Hunted Hero Comics Club Website",
